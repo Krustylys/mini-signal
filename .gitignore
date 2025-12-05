@@ -1,0 +1,10 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Key files (VERY IMPORTANT)
+.mini_signal_identity
